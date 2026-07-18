@@ -1,1 +1,0 @@
-# CNN-Model-for-plant-diease-prediction-
